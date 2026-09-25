@@ -17,7 +17,13 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 
 ## Character Information
 
-- a
+- Abilities / Skills
+   - Over Fire Emblem history, there has been a wide variety of times units can have special abilities / skills
+   - None: In this section, there were no special abilities or skills. Keeps things simple.
+   - Class only: When a unit promoted to an advance class, they may gain some sort of special ability.
+   - Manual: Every now and then, you may receive a manual as loot which when consumed by a unit, will grant them that ability for the rest of the game.
+   - Character specific: Each character has a specific ability that is unique or semi unique to them. 
+   - Mastery / Equip-able Skills: Each unit has some sort of point system that can be used to learn skills. They then can equip a certain amount of skills at a certain time, and can swap what skills they have active outside of combat.
 
 ## Enemy AI
 
