@@ -13,6 +13,8 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 
 - September 19th - 25th (In Progress)
 
+## Requirements Doc (In Progress)
+
 ## Research Notes
 
 Decdided it was too big to put on the main project wiki page, so created a separate page for them here: [[Research Notes]]
