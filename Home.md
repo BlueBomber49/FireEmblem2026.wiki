@@ -9,6 +9,10 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 - [Organization Chart](Team-Org-Chart)
 - [Github Link](https://github.com/BlueBomber49/FireEmblem2026)
 
+## Status Reports
+
+- September 19th - 25th (In Progress)
+
 # Research Notes
 
 ## Character Information
