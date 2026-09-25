@@ -2,7 +2,7 @@ Welcome to the Fire Emblem Wiki.
 
 # Overview
 
-info to add
+Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the GBA edition Fire Emblem games, but giving us the freedom to add features that we particularly like or enjoy, or new direction that prior Fire Emblem games don’t currently include. 
 
 # Links
 
