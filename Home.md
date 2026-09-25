@@ -15,6 +15,8 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 
 # Research Notes
 
+Decdided it was too big to put on the main project wiki page, so created a separate page for them here: [[Research Notes]]
+
 ## Character Information
 
 - Abilities / Skills
