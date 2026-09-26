@@ -13,7 +13,8 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 
 ## Status Reports
 
-- [September 19th - 25th](https://github.com/user-attachments/files/32688071/Status.Report.1.xlsx)
+- September 19th - 25th [Online Google Sheets](https://docs.google.com/spreadsheets/d/1k0wgLcq-roNM9Hvmbal3BLmPK5MbBlUbSJmR-fsTpoY/edit?usp=sharing) [Download Excel File](https://github.com/user-attachments/files/32688120/Status.Report.1.xlsx)
+
 
 ## Research Notes
 
