@@ -54,7 +54,18 @@
   - Using a staff or white magic: Lots of different calculations
   - Other actions (like dancing, stealing, or summoning): 10
 - [Hit Rate](https://fireemblem.fandom.com/wiki/Hit_Rate)
-- Variety of different [Battle Formulas](https://fireemblem.fandom.com/wiki/Battle_Formulas)
+- Variety of different [Battle Formulas](https://fireemblem.fandom.com/wiki/Battle_Formulas) Below is specifically FE 7 battle formulas.
+  - Attack Speed = Speed if Weapon Weight <= Con, else = Speed - (Weapon Weight - Con)
+  - Unit can attack twice in a battle if its speed is 4+ speed higher than opponent. If A initiated the battle, then A attacks before and after B. If B initiated the battle, then B attacks first, then A attacks twice afterwards.
+  - Hit Rate = Weapon Accuracy + Skill x 2 + Luck / 2 + Support Bonus + S-Rank Bonus (+5 bonus if the character has S rank in that weapon) + Tactician Bonus (I have no idea what this is)
+  - Avoid = Attack Speed x 2 + Luck + Terrain Bonus + Support Bonus + Tactician Bonus
+  - Accuracy = Hit Rate (Attacker) - Evade (Defender) + Triangle Bonus (+/-1 damage and +/- 15 Accuracy) with a Max of 100 and a Min of 0
+  - Defense = Terrain Bonus + Defense + Support Bonus for Physical attacks, and Terrain Bonus + Resistance + Support Bonus for Magical attacks
+  - Damage = Attack Power (attacker) - Defense Power (defender) with a minimum of 0
+  - Critical Damage = [Attack Power (attacker) - Defense Power (defender)] x 3, with a minimum of 0
+  - Critical Rate = Weapon Critical + Skill / 2 + Support Bonus + Class Critical (+15 if you are specific classes) + S-Rank Bonus
+  - Critical Evade = Luck + Support Bonus + Tactician Bonus
+  - Critical Chance = Critical Rate - Critical Evade, with a maximum of 100 and a minimum of 0
 
 ## Player Actions
 
