@@ -69,7 +69,11 @@
 
 ## Player Actions
 
-- a
+- [Action cost in FE7](https://www.reddit.com/r/fireemblem/comments/jj2y8k/action_cost_in_fe7_what_actions_do_or_do_not_end/)
+  - Free actions: Discard, equip, arena (check)*, vendor / armory (check)
+  - Partial actions: trade, merch, take**, give**, ride***, exit****
+  - Full actions: drop, rescue****, use, talk, support, chest, door, visit, and vendor/armory (purchase or sale)
+  - Ending actions: attack, staff, dance / play, steal, arena (battle), use (promotion item), wait, and seize
 
 ## UI
 
