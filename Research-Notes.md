@@ -30,10 +30,8 @@
   - Decision Tree Breakdown:
     - At start of enemy phase, list all units as not having moved, and select units one by one causing them to act.
     - Check for Healing AI, then check the specific enemy AI. If attacking, see what the best target is (kills first, then dealing damage, then minimizing damage taken, than other priorities such as proximity or crit rate, or choose randomly). Choose best weapon based on most damage or have at least a certain threshold for chance to hit.
-  - Specific FE Game AI Quirks
-    - FE1: Always will target Marth if possible. Then it will focus on dealing more damage (meaning dealing 0 damage would make the AI not target you), taking less damage, not being countered attacked, and being on a certain tile. All enemy units have a set order to move in. Healers will randomly heal someone or no one (if random roll is too low) as there is no staff durability.
-    - FE2: Similar to FE1, but won't target only main character. Since you can always deal at least 1 damage, it will prioritize dealing damage first, then not taking damage or taking less damage than they deal, or if a different enemy has attacked the unit. Doesn't care about chance to hit. Teleporters and Summoners will have a random chance to act, or not do anything
-    - FE3: Prioritize kills highly above other attack targets. Encourage targeting of lower HP units, targeting the same unit attacked previously, and placing unit in defensive terrain if possible. Healers have
+  - Specific AI Quirks in FE7
+    - 
 
 ## Level Design
 
