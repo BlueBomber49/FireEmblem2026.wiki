@@ -7,7 +7,7 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 # Links
 
 - [Organization Chart](Team-Org-Chart)
-- Requirements Doc (In Progress)
+- Requirements Doc [Online Google Docs](https://docs.google.com/document/d/17Bp8NUjv81aEUXnnfLyBxXoeFn__FAJMv2laWwUx1GU/edit?usp=sharing) [Download Word Document](https://github.com/user-attachments/files/32860093/Fire.Emblem.Project.Requirements.Documentation.docx)
 - [Proposal Page](https://github.com/cs428TAs/f2026/wiki/Fire-Emblem-Game)
 - [Meeting Notes](https://docs.google.com/document/d/175def4HjGMQZNptfUAx3n2AN8NsQ0xeBFujEQ-amzoE/edit?usp=sharing)
 
