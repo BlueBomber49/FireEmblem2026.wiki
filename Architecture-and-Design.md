@@ -9,7 +9,7 @@ Levels are controller classes wrapping both map data and unit state, while also 
 
 MapData holds the vertex layers of the map and the data used to instantiate units.
 Levels can be serialized and deserialized to and from JSON for human readability and portability. 
-Unit movement is also currently calculated here since movement requires terrain data, and since both the unit state and the interactive map are instantiated and stored in Level at runtime this was the most convenient place to put it. 
+Unit movement is also currently calculated here since movement requires terrain data, and since both the unit state and the interactive map are instantiated and stored in Level this was the most convenient place to put it. 
 ```
 Level
 	MapData
