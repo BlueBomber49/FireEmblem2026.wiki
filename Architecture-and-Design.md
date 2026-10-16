@@ -37,7 +37,7 @@ User interface components include the main menu, unit action menu, movement over
 
 * Performance - Godot enables performant rendering of hundreds to thousands of sprites and efficient pathfinding operations on tile based maps. Our system allows us to easily reason about and create maps and levels while also maintaining compatibility with Godot's built in features.
 
-* Functionality 
+* Functionality - Features will be fleshed out as development progresses.
 
 * Competitiveness - Tile and turn based games are a long and well documented video game tradition, but the efficiency of a map system that skips almost all manual tile placement radically frees up developer resources. Our method, although more complicated than some ways of doing things makes designing and testing the actual content of the game much, much faster and easier than traditional techniques that rely more heavily on manual interaction with the game engine and IDE. A developer now only needs to place a single vertex in our map editor for all the surrounding tiles to automatically update to the correct sprite and terrain.
 
