@@ -5,11 +5,11 @@ Fire Emblem is a singleplayer turn-based tile tactics game.
 
 ## Major Components
 ### Maps and Levels
-Levels are controller classes containing map data and unit state. Maps are made up of a data layer that includes vertex data for various terrain types to shift the tile-picking work from the developer to the codebase, while we use a build function, (`toTscn()`) to leverage the builtin Godot classes for tile based maps generated from that data layer for the visual components and unit interactions in Level.
+Levels are controller classes wrapping both map data and unit state, while also containing methods for unit interaction and the gameplay loop. Maps are made up of a data layer that includes vertex data for various terrain types to shift the tile-picking work from the developer to the codebase, while we use a custom build function, (`toTscn()`) to leverage the builtin Godot classes for tile based maps generated from that data layer for the visual components and unit interactions in Level.
 
 MapData holds the vertex layers of the map and the data used to instantiate units.
 Levels can be serialized and deserialized to and from JSON for human readability and portability. 
-Unit movement is also currently calculated here since movement requires terrain data.
+Unit movement is also currently calculated here since movement requires terrain data, and since both the unit state and the interactive map are instantiated and stored in Level at runtime this was the most convenient place to put it. 
 ```
 Level
 	MapData
