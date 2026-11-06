@@ -22,6 +22,7 @@ Create a Fire Emblem like game in GoDot, utilizing inspiration from mainly the G
 4) October 10th - 16th [Online Google Sheets](https://docs.google.com/spreadsheets/d/1kNZJv4fAVNzI85TiPAggCtQcYFBKaeteVw5tMdLhvTg/edit?usp=sharing) [Download Excel File](https://github.com/user-attachments/files/33599780/Status.Report.4.xlsx)
 5) October 17th - 23rd [Online Google Sheets](https://docs.google.com/spreadsheets/d/1yFDcxHc89MTgp7naBZ4BClyPDcVA7G35aT2BVdOBzy4/edit?usp=sharing) [Download Excel File](https://github.com/user-attachments/files/33914612/Status.Report.5.xlsx)
 6) October 24th - 30th [Online Google Sheets](https://docs.google.com/spreadsheets/d/1oIMjGNGC0HqD4EnRWIjfjfYq3F0CMXCHR55erpuVJ-s/edit?usp=sharing) [Download Excel File](https://github.com/user-attachments/files/34248623/Status.Report.6.xlsx)
+7) October 31st - November 6th [Online Google Sheets](https://docs.google.com/spreadsheets/d/1ptJEGNVTMM5Erk1qJCWoH8BteGp8V0OZt3GayCqRnb4/edit?usp=sharing) [Download Excel File] (In Progress)
 
 
 
